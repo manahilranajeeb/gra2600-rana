@@ -546,3 +546,13 @@ input:focus:valid, textarea:focus:valid, select:focus:valid {
 #nav-toggle:checked + .hamburger span:nth-child(3) {
   transform: translateY(-9.5px) rotate(-45deg);
 }
+
+li label{
+  cursor: pointer;
+}
+
+/*doing this to keep it short instead of using span*/
+li label:has(input[type="checkbox"]:checked) {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
